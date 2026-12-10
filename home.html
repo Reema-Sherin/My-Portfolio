@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reema Sherin ✿ Computer Science Student & Developer</title>
+<meta name="description" content="Portfolio of Reema Sherin, a B.Tech Computer Science student interested in applied AI and full-stack development. Explore her projects, technical skills and creative work.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8e1;--dot:#ffe3a3;--ink:#4a2c3a;--muted:#7d5f6c;--line:#4a2c3a;
+--pink:#ffc9db;--butter:#ffe69a;--peach:#ffd8c2;--lilac:#e5d9ff;--mint:#cdeedd;--paper:#fffdf6;--pi:#4a2c3a;
+--head:'Fredoka','Trebuchet MS',system-ui,sans-serif;--body:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;--hand:'Caveat','Comic Sans MS',cursive;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2d2233;--dot:#3b2d43;--ink:#fff0f5;--muted:#d9bfcb;--line:#ffc9db;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2d2233;--dot:#3b2d43;--ink:#fff0f5;--muted:#d9bfcb;--line:#ffc9db;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1.5px,transparent 1.5px) 0 0/22px 22px;color:var(--ink);font:17px/1.6 var(--body);overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;flex-wrap:wrap;gap:8px}
+.logo{font:600 24px var(--head);text-decoration:none}
+.logo span{color:#ff7aa2}
+nav div a{font:600 15px var(--head);text-decoration:none;margin-left:6px;padding:6px 14px;border-radius:99px;border:2px solid transparent}
+nav div a:hover{background:var(--pink);color:var(--pi);border-color:var(--pi)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;padding:36px 0 50px}
+.hand{font:600 28px var(--hand);color:#ff6f9a;transform:rotate(-3deg);display:inline-block}
+h1{font:600 clamp(40px,8vw,74px)/1.02 var(--head);margin:6px 0 16px}
+h1 mark{background:linear-gradient(transparent 55%,var(--butter) 55%);color:inherit;padding:0 4px}
+h1 .p{color:#ff7aa2}
+.lead{font-size:19px;color:var(--muted);max-width:520px}
+.focus{margin-top:16px}.focus .chip{font-size:15px;padding:5px 14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{font:600 16px var(--head);text-decoration:none;padding:11px 22px;border-radius:99px;border:2.5px solid var(--pi);background:var(--paper);color:var(--pi);box-shadow:4px 4px 0 var(--pi);transition:.15s;display:inline-block}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--pi)}
+.btn.p{background:var(--pink)}
+.btn.y{background:var(--butter)}
+.blob{position:relative;aspect-ratio:1;max-width:340px;margin:auto;width:100%}
+.blob .b{position:absolute;inset:6%;background:var(--pink);border:3px solid var(--pi);border-radius:58% 42% 55% 45%/48% 56% 44% 52%;box-shadow:8px 8px 0 var(--pi);animation:morph 9s ease-in-out infinite;display:grid;place-items:center;color:var(--pi)}
+.blob{margin-top:60px}
+.me{position:absolute;left:50%;bottom:6%;height:120%;width:auto;max-width:none;z-index:2;transform:translateX(-50%);transition:.3s;filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(6px 7px 0 var(--pi))}
+.me:hover{transform:translateX(-50%) rotate(-2deg) scale(1.03)}
+.tagme{position:absolute;bottom:-3%;left:50%;transform:translateX(-50%) rotate(-3deg);z-index:3;font:600 22px var(--hand);background:var(--butter);color:var(--pi);border:2.5px solid var(--pi);border-radius:99px;padding:2px 16px;box-shadow:3px 3px 0 var(--pi);white-space:nowrap}
+.fl{z-index:3}
+@keyframes morph{50%{border-radius:42% 58% 45% 55%/56% 44% 56% 44%}}
+.fl{position:absolute;font-size:34px;animation:bob 4s ease-in-out infinite}
+.fl:nth-child(2){top:2%;right:6%;animation-delay:-1s}.fl:nth-child(3){bottom:6%;left:0;animation-delay:-2s;font-size:40px}.fl:nth-child(4){top:30%;left:-4%;animation-delay:-3s;font-size:26px}.fl:nth-child(5){bottom:2%;right:4%;animation-delay:-.5s}
+@keyframes bob{50%{transform:translateY(-12px) rotate(10deg)}}
+/* marquee */
+.mq{background:var(--butter);border-block:3px solid var(--pi);overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -30px;color:var(--pi)}
+.mq div{display:inline-block;padding:12px 0;font:600 20px var(--head);animation:run 28s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:60px 0 10px}
+h2{font:600 clamp(32px,6vw,46px) var(--head);margin:0 0 6px}
+h2 .hand{font-size:.7em;margin-left:8px}
+.sub{color:var(--muted);margin:0 0 26px}
+/* filters */
+.flt{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.flt button{font:600 15px var(--head);padding:8px 18px;border-radius:99px;border:2.5px solid var(--pi);background:var(--paper);color:var(--pi);cursor:pointer}
+.flt button[aria-pressed="true"]{background:var(--pink);box-shadow:3px 3px 0 var(--pi)}
+/* notebook */
+.note{position:relative;background:var(--paper);color:var(--pi);border:3px solid var(--pi);border-radius:18px;padding:34px 28px 26px 70px;box-shadow:8px 8px 0 var(--pink);transform:rotate(-.8deg);margin-bottom:34px;
+background-image:repeating-linear-gradient(transparent 0 31px,#f3c5d4 31px 32px);background-position:0 18px}
+.note:before{content:"";position:absolute;left:46px;top:0;bottom:0;border-left:2.5px solid #ff9ab9}
+.note:after{content:"";position:absolute;left:14px;top:30px;bottom:30px;width:14px;background:radial-gradient(circle,var(--bg) 6px,var(--pi) 6.5px 8px,transparent 8.5px) 0 0/14px 64px}
+.tape{position:absolute;top:-16px;left:42%;width:110px;height:30px;background:rgba(255,230,154,.85);border:2px dashed #e9c35b;transform:rotate(3deg)}
+.note h3{font:600 28px var(--head);margin:0 0 4px}
+.note .hand{font-size:24px;color:#ff6f9a}
+.note ul{margin:12px 0 16px;padding-left:18px}
+.note li{margin-bottom:6px}
+/* stickers */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px}
+.st{position:relative;border:3px solid var(--pi);border-radius:22px;padding:24px 22px;color:var(--pi);box-shadow:6px 6px 0 var(--pi);transition:.2s}
+.st:nth-child(odd){transform:rotate(-1.5deg)}.st:nth-child(even){transform:rotate(1.3deg)}
+.st:hover{transform:rotate(0) translateY(-6px);box-shadow:9px 11px 0 var(--pi)}
+.st.hide{display:none}
+.st .em{font-size:36px;display:block;margin-bottom:4px}
+.st h3{font:600 21px/1.2 var(--head);margin:0 0 6px}
+.st p{margin:0 0 12px;font-size:15.5px}
+.c1{background:var(--pink)}.c2{background:var(--butter)}.c3{background:var(--peach)}.c4{background:var(--lilac)}.c5{background:var(--mint)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:600 12.5px var(--head);padding:3px 11px;border-radius:99px;background:rgba(255,255,255,.7);border:2px solid var(--pi);color:var(--pi)}
+.lnk{font:600 15px var(--head);color:var(--pi);margin-right:16px}
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;padding-top:10px}
+.sn{position:relative;padding:30px 20px 22px;color:var(--pi);border:2.5px solid var(--pi);border-radius:6px 6px 26px 6px;box-shadow:5px 5px 0 var(--pi);transition:.2s}
+.sn:nth-child(3n+1){transform:rotate(-2deg)}.sn:nth-child(3n+2){transform:rotate(1.5deg)}.sn:nth-child(3n){transform:rotate(-.8deg)}
+.sn:hover{transform:rotate(0) scale(1.03)}
+.sn:before{content:"";position:absolute;top:-13px;left:calc(50% - 40px);width:80px;height:24px;background:rgba(255,255,255,.65);border:2px dashed var(--pi);transform:rotate(-3deg)}
+.sn .d{font:600 22px var(--hand)}
+.sn h3{font:600 18px/1.25 var(--head);margin:2px 0 6px}
+.sn p{margin:0;font-size:15px}
+/* skills */
+.sk{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.skg{font:600 28px var(--hand);color:#ff6f9a;margin:0 0 6px}
+.sk span{font:600 17px var(--head);padding:9px 20px;border-radius:99px;border:2.5px solid var(--pi);color:var(--pi);box-shadow:3px 3px 0 var(--pi);transition:.2s;cursor:default}
+.sk span:hover{transform:translateY(-6px) rotate(-4deg)}
+/* contact */
+.ct{margin:70px 0 30px;text-align:center;background:var(--pink);color:var(--pi);border:3px solid var(--pi);border-radius:34px;padding:50px 22px;box-shadow:9px 9px 0 var(--pi);position:relative}
+.ct h2{margin-bottom:8px}
+.ct p{max-width:480px;margin:0 auto 22px}
+.ct .btns{justify-content:center}
+.ct .hand{font-size:30px;color:#c2285c}
+footer{text-align:center;color:var(--muted);padding:18px 0 40px;font-size:15px}
+.sp{position:fixed;pointer-events:none;z-index:9;font-size:16px;color:#ff7aa2;animation:fade .9s forwards}
+@keyframes fade{to{opacity:0;transform:translateY(18px) scale(.4) rotate(90deg)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.blob{max-width:240px;margin-top:50px}.note{padding:30px 18px 22px 58px}.note:before{left:38px}.mq{margin:0 -20px}}
+
+[hidden]{display:none!important}
+.tw{color:#ff7aa2}.cur{color:#ff7aa2;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.hero h1{font-size:clamp(34px,6.4vw,62px)}.twl{display:block;min-height:1.1em}.ph{padding-top:10px}
+.hero>div:first-child>*{animation:pop .7s both}.hero>div:first-child>*:nth-child(2){animation-delay:.1s}.hero>div:first-child>*:nth-child(3){animation-delay:.2s}.hero>div:first-child>*:nth-child(4){animation-delay:.3s}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.blob .ini{display:none;position:absolute;inset:0;place-items:center;font:600 120px var(--head);z-index:1;color:var(--pi)}.blob.noimg .ini{display:grid}
+a.st,a.note{display:block;text-decoration:none}
+.st .go{font:600 15px var(--head);display:inline-block;margin-top:8px;border-bottom:2.5px solid var(--pi)}
+.note:hover{transform:rotate(0)}.grid .wide{grid-column:1/-1}
+.proj{padding:10px 20px 50px}
+.back{margin:14px 0 8px}
+.ph h1{font-size:clamp(34px,6vw,56px);margin:6px 0 10px}
+.proj section{padding:34px 0 0}
+.proj h2{font-size:clamp(26px,4.5vw,34px)}
+.pn{background:var(--paper);color:var(--pi);border:3px solid var(--pi);border-radius:20px;padding:22px 24px;box-shadow:6px 6px 0 var(--pi)}
+.pn h3{font:600 20px var(--head);margin:0 0 8px}.pn p{margin:0 0 10px}.pn ul{margin:0;padding-left:20px}.pn li{margin-bottom:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.flow{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.flow div{padding:12px 16px;border:2.5px solid var(--pi);border-radius:14px;font:600 16px var(--head);color:var(--pi)}
+.flow b{text-align:center;color:#ff6f9a;font-size:22px;line-height:1}
+.bars div{margin-bottom:14px}.bars span{display:flex;justify-content:space-between;font:600 15px var(--head);margin-bottom:4px}
+.bars em{display:block;height:20px;border:2.5px solid var(--pi);border-radius:99px;background:#fff;overflow:hidden}
+.bars i{display:block;height:100%;width:0;background:var(--pink);border-right:2.5px solid var(--pi);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+.steps li:before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--pink);border:2.5px solid var(--pi);display:grid;place-items:center;font:600 16px var(--head)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.shot{margin:0;background:var(--paper);border:3px solid var(--pi);border-radius:16px;padding:10px;box-shadow:5px 5px 0 var(--pi);color:var(--pi)}
+.shot img{width:100%;border-radius:8px;display:block;cursor:zoom-in;background:#fff}
+.shot figcaption{font:600 14px var(--head);padding:8px 4px 0}
+.shot .ph2{display:none;aspect-ratio:4/3;place-items:center;text-align:center;border-radius:8px;border:2px dashed var(--pi);background:var(--lilac);padding:12px;font-size:14px}
+.shot.miss img{display:none}.shot.miss .ph2{display:grid}
+.lb{position:fixed;inset:0;background:rgba(45,34,51,.9);display:grid;place-items:center;z-index:20;padding:20px;cursor:zoom-out}.lb img{max-width:100%;max-height:100%;border-radius:12px;border:3px solid #fff;background:#fff}
+.gal{align-items:start}.fn{font-size:14px;color:var(--muted);margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Library Management System gallery */
+#library .gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    object-position: center;
+    background: #fff;
+    padding: 8px;
+    border-radius: 12px;
+}
+</style>
+</head>
+<body>
+<div class="wrap"><nav><a class="logo" href="#top">reema<span>.</span>sherin ✿</a><div><a href="#work">work</a><a href="#story">story</a><a href="#skills">skills</a><a href="#hi">say hi</a></div></nav></div>
+<main id="home">
+<div class="wrap">
+<header class="hero" id="top">
+<div>
+<span class="hand">hello! ♡</span>
+<h1>Hi, I’m Reema. I build software with a growing interest in <span class="twl"><span class="tw" aria-live="polite"></span><span class="cur">|</span></span></h1>
+<p class="lead">I’m a B.Tech Computer Science student interested in applied AI and full-stack development. I enjoy turning ideas into practical applications, exploring new technologies, and creating experiences that are both useful and intuitive.</p>
+<div class="btns"><a class="btn p" href="#work">see my work ✿</a><a class="btn y" href="https://github.com/Reema-Sherin" target="_blank" rel="noopener">github</a><a class="btn" href="https://www.linkedin.com/in/reema-sherin" target="_blank" rel="noopener">linkedin</a></div>
+</div>
+<div class="blob"><div class="b"></div><span class="ini">R</span>
+<img class="me" src="reema_cutout.png" alt="Reema smiling in a lavender sweater and white earmuffs" onerror="this.style.display='none';this.parentNode.classList.add('noimg')">
+<span class="tagme">b.tech cs · ’27</span><span class="fl">✨</span><span class="fl">🌸</span><span class="fl">⭐</span><span class="fl">💛</span></div>
+</header>
+</div>
+<div class="mq" aria-hidden="true"><div>Machine Learning ✿ Local AI ✿ RAG ✿ Python ✿ Django ✿ Full-Stack ✿ Supabase ✿ IoT ✿ Figma ✿ Canva ✿ Machine Learning ✿ Local AI ✿ RAG ✿ Python ✿ Django ✿ Full-Stack ✿ Supabase ✿ IoT ✿ Figma ✿ Canva ✿ </div></div>
+<div class="wrap">
+<section id="work">
+<h2>my work <span class="hand">tap a project ✿</span></h2>
+<p class="sub">Each project opens its own page with the story, pictures and links.</p>
+<div class="flt" role="group" aria-label="Filter projects">
+<button data-f="all" aria-pressed="true">all ✿</button><button data-f="ai" aria-pressed="false">ai 🤖</button><button data-f="web" aria-pressed="false">web 💻</button><button data-f="design" aria-pressed="false">design 🎨</button><button data-f="hardware" aria-pressed="false">hardware 🔧</button>
+</div>
+
+<div class="grid" id="grid">
+
+    <a class="note wide" data-t="ai web" href="#diary">
+        <span class="tape"></span>
+        <span class="hand">★ featured · AI + full-stack</span>
+        <h3>Dear Diary 📖</h3>
+        <p>A personal journaling platform with mood tracking, voice journaling and optional local AI features for private diary reflections and question answering.</p>
+        <div class="chips" style="margin-bottom:12px">
+            <span class="chip">Django</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">RAG</span>
+            <span class="chip">Local LLMs</span>
+        </div>
+        <span class="go" style="font:600 16px var(--head);border-bottom:2.5px solid var(--pi)">open project</span>
+    </a>
+
+    <a class="st c4" data-t="ai" href="#demand">
+        <span class="em">📈</span>
+        <h3>Smart Product Demand Prediction</h3>
+        <p>A machine learning classification project exploring product demand patterns using Amazon sales data and logistic regression.</p>
+        <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">Machine Learning</span>
+        </div>
+        <span class="go">open project</span>
+    </a>
+
+    <a class="st c2" data-t="web" href="#library">
+        <span class="em">📚</span>
+        <h3>Library Management System</h3>
+        <p>A Django-based web application featuring authentication, book management and catalogue search.</p>
+        <div class="chips">
+            <span class="chip">Django</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQLite</span>
+        </div>
+        <span class="go">open project</span>
+    </a>
+
+    <a class="st c5" data-t="hardware web" href="#pillbox">
+        <span class="em">💊</span>
+        <h3>Smart IoT Pill Box</h3>
+        <p>A team-built medication reminder system combining ESP32 hardware, automated dispensing and a cloud-connected monitoring dashboard.</p>
+        <div class="chips">
+            <span class="chip">ESP32</span>
+            <span class="chip">Arduino</span>
+            <span class="chip">Supabase</span>
+            <span class="chip">IoT</span>
+        </div>
+        <span class="go">open project</span>
+    </a>
+
+    <a class="st c1" data-t="design" href="#designs">
+        <span class="em">🎨</span>
+        <h3>UI/UX Design Collection</h3>
+        <p>A collection of interface design explorations, including a music app onboarding flow, concert landing page and fashion e-commerce interface.</p>
+        <div class="chips">
+            <span class="chip">Figma</span>
+            <span class="chip">UI/UX</span>
+            <span class="chip">Visual Design</span>
+        </div>
+        <span class="go">explore designs</span>
+    </a>
+
+</div>
+
+</section>
+
+
+<section id="story">
+    <h2>my story <span class="hand">so far ♡</span></h2>
+    <p class="sub">A little about what I've learned, built and been part of along the way.</p>
+
+    <div class="notes">
+
+        <div class="sn c4">
+            <span class="d">2023 – 2027</span>
+            <h3>B.Tech Computer Science · MES College of Engineering</h3>
+            <p>Building my foundation in computer science through coursework, projects and hands-on learning in software development, AI and machine learning.</p>
+        </div>
+
+        <div class="sn c5">
+            <span class="d">07/2024 – Present</span>
+            <h3>Associate Marketing Officer · IEDC, MESCE</h3>
+            <p>Grew from Supporting Member to Content Lead and then Associate Marketing Officer. Contributed to content creation, captions, posters and promotional materials for initiatives and events.</p>
+        </div>
+
+        <div class="sn c1">
+            <span class="d">01/2026 – 02/2026</span>
+            <h3>AI/ML Intern · ICT Academy</h3>
+            <p>Explored machine learning and data analysis using Python, Pandas and NumPy. Worked on a product demand prediction project using logistic regression.</p>
+        </div>
+
+        <div class="sn c2">
+            <span class="d">06/2026 – 07/2026</span>
+            <h3>Web Developer Intern · Nestsoft</h3>
+            <p>Developed a Library Management System using Python and Django, gaining practical experience with models, views, templates and database operations.</p>
+        </div>
+
+        <div class="sn c3">
+            <span class="d">11/2025 – 08/2026</span>
+            <h3>Freelance Creative Content &amp; Design · TalentKite</h3>
+            <p>Created social media content, written copy and promotional graphics. Also represented the team at Scale Up Conclave 2026.</p>
+        </div>
+
+        <div class="sn c1">
+            <span class="d">07/2025 – 08/2025</span>
+            <h3>UI/UX Intern · Cognifyz</h3>
+            <p>Worked on UI/UX design tasks using Figma and Canva, exploring screen layouts, visual hierarchy and interface design.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section id="skills">
+    <h2>my toolbox <span class="hand">✿</span></h2>
+    <p class="sub">The languages, tools and concepts I've explored through projects and hands-on learning.</p>
+
+    <div class="skg">programming &amp; development</div>
+    <div class="sk">
+        <span class="c1">Python</span>
+        <span class="c2">Java</span>
+        <span class="c4">C</span>
+        <span class="c5">HTML</span>
+        <span class="c3">CSS</span>
+        <span class="c1">JavaScript</span>
+        <span class="c2">Django</span>
+        <span class="c4">SQL</span>
+        <span class="c5">SQLite</span>
+    </div>
+
+    <div class="skg">ai &amp; data</div>
+    <div class="sk">
+        <span class="c4">Machine Learning</span>
+        <span class="c5">Pandas</span>
+        <span class="c3">NumPy</span>
+        <span class="c1">Data Analysis</span>
+        <span class="c2">RAG</span>
+        <span class="c4">Ollama</span>
+        <span class="c5">Local LLMs</span>
+    </div>
+
+    <div class="skg">tools &amp; platforms</div>
+    <div class="sk">
+        <span class="c2">Git</span>
+        <span class="c4">GitHub</span>
+        <span class="c5">Figma</span>
+        <span class="c3">Canva</span>
+        <span class="c1">Supabase</span>
+        <span class="c2">Wokwi</span>
+    </div>
+
+    <div class="skg">computer science fundamentals</div>
+    <div class="sk">
+        <span class="c4">OOP</span>
+        <span class="c5">DBMS</span>
+        <span class="c3">Operating Systems</span>
+        <span class="c1">Computer Networks</span>
+    </div>
+
+    <div class="skg">hardware &amp; iot</div>
+    <div class="sk">
+        <span class="c1">ESP32</span>
+        <span class="c2">Arduino</span>
+        <span class="c4">RTC Module</span>
+        <span class="c5">Servo Motor</span>
+        <span class="c3">Buzzer</span>
+    </div>
+</section>
+
+
+<section id="hi" style="padding-bottom:0">
+<div class="ct">
+<span class="hand">psst… I’m looking for internships &amp; collabs</span>
+<h2>let’s build something cute ✉️</h2>
+<p>Got an AI project, an internship or just want to say hi? My inbox is open.</p>
+<div class="btns"><a class="btn y" href="mailto:reemaa.sherin2005@gmail.com">email me</a><a class="btn" href="https://www.linkedin.com/in/reema-sherin" target="_blank" rel="noopener">linkedin</a><a class="btn" href="https://github.com/Reema-Sherin" target="_blank" rel="noopener">github</a></div>
+</div>
+</section>
+<footer></footer>
+</div>
+</main>
+<main class="proj wrap" id="diary" hidden><a class="btn back" href="#work">← all projects</a>
+    <header class="ph">
+    <span class="hand">★ a little idea that grew into something bigger</span>
+    <h1>Dear Diary 📖</h1>
+
+    <p class="lead">
+        What if a diary could do more than just store memories?
+        I wanted to build a space where people could write about
+        their days, understand their moods and revisit their
+        experiences — with a little help from AI, when they choose.
+        That idea became Dear Diary, a full-stack journaling
+        application with optional, locally processed AI features.
+    </p>
+
+    <div class="chips">
+        <span class="chip">Python</span>
+        <span class="chip">Django</span>
+        <span class="chip">SQLite</span>
+        <span class="chip">Ollama</span>
+        <span class="chip">RAG</span>
+        <span class="chip">NumPy</span>
+        <span class="chip">Chart.js</span>
+        <span class="chip">JavaScript</span>
+    </div>
+
+    <div class="btns">
+        <a class="btn p" href="https://www.youtube.com/watch?v=c60XsaeQvX4"
+           target="_blank" rel="noopener">▶ watch the demo</a>
+        <a class="btn y" href="https://github.com/Reema-Sherin/dear-diary"
+           target="_blank" rel="noopener">source on github</a>
+    </div>
+</header><section>
+    <h2>where the idea began ✿</h2>
+
+    <div class="pn">
+        <p>
+            Journaling is a simple way to capture everyday experiences,
+            but I wanted to explore how a digital diary could make those
+            experiences easier to organise and revisit.
+        </p>
+        <p>
+            I started with one central idea: create a personal space
+            where users could write freely, track their moods and
+            collect little moments from their lives. As I developed
+            it, the idea grew into something much more than a basic
+            CRUD application.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>building the experience ♡</h2>
+
+    <div class="two">
+        <div class="pn">
+            <h3>Making journaling personal</h3>
+            <p>
+                I built the core diary experience around the way people
+                naturally record their days.
+            </p>
+            <ul>
+                <li>Create, edit, delete and search diary entries</li>
+                <li>Add moods, tags, favourites and photos</li>
+                <li>Record voice notes and edit the transcribed text</li>
+                <li>Use daily prompts when inspiration runs low</li>
+            </ul>
+        </div>
+
+        <div class="pn">
+            <h3>Turning entries into memories</h3>
+            <p>
+                I wanted the app to help users look back, not just
+                write and leave.
+            </p>
+            <ul>
+                <li>Mood charts and a monthly mood calendar</li>
+                <li>Writing streaks and On This Day memories</li>
+                <li>My Little Plans — a personal to-do list</li>
+                <li>ME — an achievements timeline with photos</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>when I brought AI into the picture 🤖</h2>
+
+    <div class="pn">
+        <p>
+            This was the part I was especially curious about.
+            Instead of adding AI just for the sake of having it,
+            I explored how it could make a journaling experience
+            more reflective and interactive.
+        </p>
+    </div>
+
+    <div class="two" style="margin-top:20px">
+        <div class="pn">
+            <h3>01 · Reflect</h3>
+            <p>
+                Users can request a short AI-generated reflection
+                on an individual diary entry. It offers another
+                perspective on something they have written.
+            </p>
+        </div>
+
+        <div class="pn">
+            <h3>02 · Ask Your Diary</h3>
+            <p>
+                Users can ask questions about their past entries
+                in natural language. The application retrieves
+                relevant diary entries and uses them as context
+                for an answer.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>a peek behind the scenes ⚙️</h2>
+
+    <div class="two">
+        <div class="pn">
+            <h3>How Ask Your Diary works</h3>
+            <ol class="steps">
+                <li>The user's question is converted into an embedding.</li>
+                <li>Relevant diary entries are retrieved using embedding similarity.</li>
+                <li>Only the retrieved entries are passed as context to the local language model.</li>
+                <li>The model generates an answer and displays the entries used as sources.</li>
+            </ol>
+        </div>
+
+        <div class="pn">
+            <h3>The technology behind it</h3>
+            <ul>
+                <li><b>Django:</b> application logic, authentication and database operations</li>
+                <li><b>SQLite:</b> storing application data</li>
+                <li><b>Ollama:</b> running local language and embedding models</li>
+                <li><b>NumPy:</b> comparing stored embeddings</li>
+                <li><b>JavaScript &amp; Chart.js:</b> interactive interface and mood visualisations</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>privacy was part of the design 🔒</h2>
+
+    <div class="pn">
+        <p>
+            Diary entries can be personal, so I didn't want AI
+            features to run without the user's knowledge or choice.
+            I added consent checks before AI functionality is used.
+        </p>
+        <ul>
+            <li>AI features are off by default and require user consent.</li>
+            <li>Diary retrieval is restricted to the logged-in user's entries.</li>
+            <li>Answers include their source entries for verification.</li>
+            <li>Prompts instruct the model not to diagnose or provide medical advice.</li>
+            <li>Image uploads are size-limited and validated.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>the little details ✨</h2>
+
+    <div class="gal">
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/home.jpeg"
+                 alt="Dear Diary homepage" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Homepage screenshot</div>
+            <figcaption>The home dashboard</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/write_entry.jpeg"
+                 alt="Writing a diary entry" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Write entry screenshot</div>
+            <figcaption>Writing a new memory</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/mood_calender.jpeg"
+                 alt="Mood calendar" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Mood calendar screenshot</div>
+            <figcaption>A calendar of moods</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/ask_your_diary.jpeg"
+                 alt="Ask Your Diary interface" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Ask Your Diary screenshot</div>
+            <figcaption>Asking questions about past entries</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/reflection.jpeg"
+                 alt="AI reflection interface" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Reflection screenshot</div>
+            <figcaption>AI-powered reflection</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/privacy.jpeg"
+                 alt="AI consent settings" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Privacy screenshot</div>
+            <figcaption>AI consent settings</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/to_do.jpeg"
+                 alt="My Little Plans to-do list" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 To-do screenshot</div>
+            <figcaption>My Little Plans</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="https://github.com/Reema-Sherin/dear-diary/raw/main/screenshots/entries.jpeg"
+                 alt="Diary entries" loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Entries screenshot</div>
+            <figcaption>A collection of memories</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section>
+    <h2>what building it taught me ♡</h2>
+
+    <div class="two">
+        <div class="pn">
+            <h3>What I learned</h3>
+            <ul>
+                <li>Structuring a multi-feature Django application</li>
+                <li>Working with authentication and user-specific data</li>
+                <li>Integrating local language models into a web application</li>
+                <li>Understanding embeddings and retrieval-augmented generation</li>
+                <li>Thinking about privacy when building AI features</li>
+            </ul>
+        </div>
+
+        <div class="pn">
+            <h3>What I'm still improving</h3>
+            <ul>
+                <li>Local AI responses can take around 10–40 seconds on a laptop CPU.</li>
+                <li>Embeddings are stored as JSON and compared in Python, which is suitable for this small project but not ideal at larger scale.</li>
+                <li>Local language models can generate inaccurate answers, so retrieved sources are displayed.</li>
+                <li>A vector database such as pgvector could improve retrieval as the project grows.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="pn" style="margin-top:20px">
+        <h3>A little reflection</h3>
+        <p>
+            Dear Diary started as a way to practise full-stack
+            development, but it became an opportunity to explore
+            how AI can be integrated into a real application
+            thoughtfully. It taught me that building a useful
+            product is not only about adding features — it's also
+            about considering how people will use and trust them.
+        </p>
+    </div>
+</section>
+</main>
+<main class="proj wrap" id="demand" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ AI &amp; ML</span><h1>Smart Product Demand Prediction 📈</h1><p class="lead">
+    During my AI/ML internship, I worked with Amazon product sales
+    data and explored a question: could information about a product
+    help us classify its demand? I used Python and logistic
+    regression to turn that question into a machine learning
+    classification project.
+</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Logistic Regression</span><span class="chip">Feature engineering</span></div><div class="btns"></div></header><section><h2>the problem</h2><div class="two"><div class="pn"><h3>Why demand is hard</h3><p>Online stores struggle to estimate demand. Guess wrong and you get overstocking, lost sales and poor inventory planning.</p></div><div class="pn"><h3>Why this project matters</h3><ul><li>Helps businesses predict demand and cut inventory losses</li><li>Works on real-world unclean data</li><li>A practical, explainable ML application</li></ul></div></div></section><section><h2>data &amp; approach</h2><div class="two"><div class="pn"><h3>Dataset</h3><p>Amazon product sales dataset.</p><ul><li>Features: price, ratings, number of reviews, units bought in the last month</li><li>Target: a demand category</li></ul></div><div class="pn"><h3>Steps I followed</h3><ol class="steps"><li>Data cleaning and preprocessing</li><li>Feature engineering</li><li>Model training with logistic regression</li><li>Model evaluation</li><li>Interpretation and conclusion</li></ol></div></div><p class="fn">I chose logistic regression because it’s simple, explainable and a good baseline for classification.</p></section><section><h2>how the solution works</h2><div class="flow"><div class="c2">Input: price, ratings, reviews</div><b>↓</b><div class="c1">The model learns demand patterns</div><b>↓</b><div class="c5">Output: predicted demand category</div></div></section><section><h2>results</h2><div class="two bars"><div class="pn"><h3>Model performance</h3><div class="bars"><div><span>Accuracy<b>0.78</b></span><em><i data-w="78"></i></em></div><div><span>Precision<b>0.75</b></span><em><i data-w="75"></i></em></div><div><span>Recall<b>0.74</b></span><em><i data-w="74"></i></em></div><div><span>F1 score<b>0.74</b></span><em><i data-w="74"></i></em></div></div></div><div class="pn"><h3>What influenced demand most</h3><div class="bars"><div><span>Price<b>0.45</b></span><em><i data-w="45"></i></em></div><div><span>Reviews<b>0.35</b></span><em><i data-w="35"></i></em></div><div><span>Rating<b>0.20</b></span><em><i data-w="20"></i></em></div></div></div></div><p class="fn">Figures from my project presentation.</p></section>
+<section>
+    <h2>what I'd explore next ✿</h2>
+    <div class="pn">
+        <p>
+            This project gave me a starting point for understanding
+            how machine learning models learn patterns from data.
+            If I revisit it, I'd like to experiment with different
+            classification algorithms, improve the evaluation
+            process and explore how the model performs on unseen data.
+        </p>
+        <ul>
+            <li>Compare logistic regression with Random Forest.</li>
+            <li>Investigate class imbalance and feature importance.</li>
+            <li>Use a more robust validation strategy.</li>
+            <li>Explore a simple interface for testing predictions.</li>
+        </ul>
+    </div>
+</section>
+</main>
+<main class="proj wrap" id="library" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ full-stack web</span><h1>Library Management System 📚</h1><p class="lead">
+    My first proper journey into backend development began with
+    this project. During my internship at Nestsoft, I worked on
+    building a Library Management System using Django, learning
+    how a web application connects its interface, business logic
+    and database behind the scenes.
+</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">SQLite</span><span class="chip">HTML</span><span class="chip">CSS</span></div><div class="btns"><a class="btn y" href="https://github.com/Reema-Sherin/library-management-system" target="_blank" rel="noopener">source on github</a></div></header><section><h2>what it does</h2>
+<div class="two">
+    <div class="pn">
+        <h3>From idea to application</h3>
+        <p>
+            I wanted to build an application that could handle
+            everyday library operations through a simple interface.
+            I worked on the core functionality needed to manage
+            a book catalogue.
+        </p>
+        <ul>
+            <li>User registration and authentication</li>
+            <li>Add, view, edit and delete book records</li>
+            <li>Search through the book catalogue</li>
+        </ul>
+    </div>
+
+    <div class="pn">
+        <h3>What happened behind the scenes</h3>
+        <p>
+            This project helped me understand how Django brings
+            different parts of a web application together.
+        </p>
+        <ul>
+            <li>Models for database structure</li>
+            <li>Views for application logic</li>
+            <li>Templates for displaying information</li>
+            <li>SQLite for storing book records</li>
+        </ul>
+    </div>
+</div>
+<section>
+    <h2>📸 a look at what I built</h2>
+
+    <div class="gal">
+
+        <figure class="shot">
+            <img src="images/home.png"
+                 alt="Library Management System home page"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Home page</div>
+            <figcaption>Home Page</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="images/booklist.png"
+                 alt="Library book listing"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Book listing</div>
+            <figcaption>Book Listing</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="images/addbook.png"
+                 alt="Add book page"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Add book</div>
+            <figcaption>Adding a New Book</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="images/dashboard.png"
+                 alt="Library dashboard"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Dashboard</div>
+            <figcaption>Dashboard</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="images/login.png"
+                 alt="Library login page"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Login page</div>
+            <figcaption>User Login</figcaption>
+        </figure>
+
+        <figure class="shot">
+            <img src="images/explore.png"
+                 alt="Library explore page"
+                 loading="lazy"
+                 onerror="this.parentNode.classList.add('miss')">
+            <div class="ph2">📷 Explore page</div>
+            <figcaption>Explore Books</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<section>
+    <h2>my biggest takeaway ♡</h2>
+    <div class="pn">
+        <p>
+            Before this project, backend development felt like
+            a collection of concepts I had only studied.
+            Building this application helped me understand how
+            models, views, templates and databases work together
+            in an actual application. It gave me a foundation
+            to build more complex projects later.
+        </p>
+    </div>
+</section>
+</main>
+<main class="proj wrap" id="pillbox" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ hardware + web</span><h1>Smart IoT Pill Box 💊</h1><p class="lead">
+    What if a medicine reminder could do more than simply make
+    a sound? As part of a team mini project during my B.Tech,
+    I worked on a smart pill box that combines scheduled alerts,
+    automated compartment access and a connected dashboard
+    to help users keep track of their medication schedules.
+</p>
+<section>
+    <h2>what this project taught me ♡</h2>
+    <div class="pn">
+        <p>
+            This project introduced me to the challenges of
+            connecting software with physical hardware. I got
+            to explore how a microcontroller, sensors, actuators
+            and a cloud database can work together as one system.
+        </p>
+        <p>
+            Testing the workflow in Wokwi also helped me understand
+            the importance of checking individual components and
+            the complete system together.
+        </p>
+        <p>
+            One important limitation is that a user's confirmation
+            does not prove that medication was actually swallowed.
+            A physical confirmation mechanism would be an important
+            area to explore in a future version.
+        </p>
+    </div>
+</section>
+<div class="chips"><span class="chip">ESP32 / Arduino</span><span class="chip">RTC (DS3231)</span><span class="chip">Servo</span><span class="chip">Buzzer</span><span class="chip">Supabase</span><span class="chip">HTML/CSS/JS</span><span class="chip">Wokwi</span></div><div class="btns"></div></header><section><h2>the problem</h2><div class="two"><div class="pn"><h3>Missed doses are risky</h3><p>Elderly patients and people with chronic illness often forget medicines. Normal pill boxes and alarms depend on memory and can’t tell whether a dose was actually taken.</p></div><div class="pn"><h3>What this one adds</h3><ul><li>Timed buzzer alerts from a real-time clock</li><li>A servo that opens the compartment automatically</li><li>A live dashboard showing Pending, Taken and Missed doses</li><li>Cloud sync, so caregivers can follow along</li></ul></div></div></section><section><h2>how it works</h2><div class="pn"><ol class="steps"><li>The user adds a medicine (name, time, quantity) on the web dashboard.</li><li>It’s stored in a Supabase cloud database.</li><li>The hardware fetches the schedule and the RTC keeps checking the time.</li><li>At the scheduled time the buzzer sounds and the servo opens the compartment.</li><li>The user taps Taken or Skip. If nobody responds, it’s auto-marked Missed.</li><li>The status updates in the database and shows on the dashboard in real time.</li></ol></div></section><section><h2>see it</h2><div class="gal"><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 153812.png" alt="Web dashboard: schedule, status and hardware log" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 dashboard</div><figcaption>Web dashboard: schedule, status and hardware log</figcaption></figure><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 153832.png" alt="Medication alert with Taken / Skip buttons" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 alert</div><figcaption>Medication alert with Taken / Skip buttons</figcaption></figure><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 153906.png" alt="Circuit design: Arduino, RTC, servo, buzzer, LCD" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 circuit</div><figcaption>Circuit design: Arduino, RTC, servo, buzzer, LCD</figcaption></figure><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 153749.png" alt="Block diagram of the system" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 block diagram</div><figcaption>Block diagram of the system</figcaption></figure><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 154047.png" alt="Backend: dashboard and hardware talk to Supabase over REST" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 backend</div><figcaption>Backend: dashboard and hardware talk to Supabase over REST</figcaption></figure><figure class="shot"><img src="pillbox/Screenshot 2026-12-10 154100.png" alt="System workflow" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 workflow</div><figcaption>System workflow</figcaption></figure></div></section><section><h2>testing &amp; what’s next</h2><div class="two"><div class="pn"><h3>Testing</h3><p>Tested in the Wokwi simulator. Alerts fired on time, the buzzer and servo responded, edits synced instantly with Supabase, and the auto-timeout marked unanswered doses as missed.</p></div><div class="pn"><h3>Future scope</h3><ul><li>A mobile app for patients and caregivers</li><li>AI smart reminders based on behaviour</li><li>Voice assistant support</li><li>Sensors that confirm the pill was taken, plus emergency alerts</li></ul></div></div></section></main><main class="proj wrap" id="spotify" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ design</span><h1>Spotify Onboarding 🎧</h1><p class="lead">A mobile onboarding flow for a music streaming app, designed in Figma.</p><div class="chips"><span class="chip">Figma</span><span class="chip">UI/UX</span></div><div class="btns"></div></header><section><h2>what I made</h2><div class="pn"><h3>The brief</h3><p>I designed the first screens a new listener would see in a music streaming app.</p></div></section><section><h2>design focus</h2><div class="pn"><ul><li>Clear layout and strong typography</li><li>Consistent colour and spacing across screens</li></ul></div></section><section><h2>the design</h2><div class="gal"><figure class="shot"><img src="images/spotify.png" alt="Screen " loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 export from Figma as images/spotify-1.png</div><figcaption>Screen</figcaption></figure></div></section></main><main class="proj wrap" id="concert" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ design</span><h1>Concert Landing Page 🎤</h1><p class="lead">A promotional landing page for a concert, designed in Figma.</p><div class="chips"><span class="chip">Figma</span><span class="chip">UI/UX</span></div><div class="btns"></div></header><section><h2>what I made</h2><div class="pn"><h3>The brief</h3><p>I designed a landing page that promotes a concert tour and pushes visitors towards booking.</p></div></section><section><h2>design focus</h2><div class="pn"><ul><li>Visual hierarchy that leads the eye to what matters</li><li>Call-to-action elements that stand out</li><li>Typography and layout that make the page easy to use</li></ul></div></section><section><h2>the design</h2><div class="gal"><figure class="shot"><img src="images/Untitled (1).png" alt="Screen" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 export from Figma as images/concert-1.png</div><figcaption>Screen </figcaption></figure></div></section></main><main class="proj wrap" id="fashion" hidden><a class="btn back" href="#work">← all projects</a><header class="ph"><span class="hand">★ design</span><h1>Fashion Product Card 🛍️</h1><p class="lead">A product display interface for a fashion store, designed in Figma.</p><div class="chips"><span class="chip">Figma</span><span class="chip">UI/UX</span></div><div class="btns"></div></header><section><h2>what I made</h2><div class="pn"><h3>The brief</h3><p>I designed a product card and navigation for a fashion e-commerce page.</p></div></section><section><h2>design focus</h2><div class="pn"><ul><li>A custom colour palette</li><li>Navigation elements that are easy to find</li><li>A modern, visually appealing look</li></ul></div></section><section><h2>the design</h2><div class="gal"><figure class="shot"><img src="images/product card.png" alt="Screen" loading="lazy" onerror="this.parentNode.classList.add('miss')"><div class="ph2">📷 export from Figma as images/fashion-1.png</div><figcaption>Screen </figcaption></figure></div></section></main>
+
+<main class="proj wrap" id="designs" hidden>
+
+    <a class="btn back" href="#work">← all projects</a>
+
+    <header class="ph">
+        <span class="hand">★ creative explorations</span>
+        <h1>UI/UX Design Collection 🎨</h1>
+
+       <p class="lead">
+            Not every idea starts with code. This collection brings
+            together a few of my early interface design explorations
+            in Figma — from a music app onboarding experience to a
+            concert landing page and an e-commerce product interface.
+            Each one gave me a chance to experiment with layout,
+            typography, colour and visual hierarchy.
+        </p>
+        <div class="chips">
+            <span class="chip">Figma</span>
+            <span class="chip">UI/UX</span>
+            <span class="chip">Visual Design</span>
+            <span class="chip">Prototyping</span>
+        </div>
+    </header>
+
+    <section>
+        <h2>selected explorations</h2>
+
+        <div class="two">
+
+            <div class="pn">
+                <h3>🎧 Spotify Onboarding</h3>
+                <p>
+                    A mobile onboarding concept for a music streaming
+                    application, focusing on clear layouts, typography
+                    and a consistent visual experience.
+                </p>
+            </div>
+
+            <div class="pn">
+                <h3>🎤 Concert Landing Page</h3>
+                <p>
+                    A promotional landing page concept designed to
+                    communicate event information through visual
+                    hierarchy and clear calls to action.
+                </p>
+            </div>
+
+            <div class="pn" style="grid-column:1/-1">
+                <h3>🛍️ Fashion Product Card</h3>
+                <p>
+                    An e-commerce interface exploration focusing on
+                    product presentation, colour selection and intuitive
+                    navigation.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>design gallery</h2>
+
+        <div class="gal">
+
+            <figure class="shot">
+                <img src="images/spotify.png"
+                     alt="Spotify onboarding design"
+                     loading="lazy"
+                     onerror="this.parentNode.classList.add('miss')">
+                <div class="ph2">📷 Spotify onboarding design</div>
+                <figcaption>Spotify Onboarding</figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img src="images/Untitled (1).png"
+                     alt="Concert landing page design"
+                     loading="lazy"
+                     onerror="this.parentNode.classList.add('miss')">
+                <div class="ph2">📷 Concert landing page design</div>
+                <figcaption>Concert Landing Page</figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img src="images/product card.png"
+                     alt="Fashion product card design"
+                     loading="lazy"
+                     onerror="this.parentNode.classList.add('miss')">
+                <div class="ph2">📷 Fashion product card design</div>
+                <figcaption>Fashion Product Card</figcaption>
+            </figure>
+
+        </div>
+    </section>
+<section>
+    <h2>what I explored through design ♡</h2>
+    <div class="pn">
+        <p>
+            These projects helped me experiment with how visual
+            decisions influence the way people experience an
+            interface. I explored different layouts, colour
+            combinations, typography and ways of presenting
+            information clearly.
+        </p>
+        <p>
+            They also helped me appreciate the connection between
+            design and development: a good interface needs to
+            look appealing, but it should also be understandable
+            and easy to navigate.
+        </p>
+    </div>
+</section>
+</main>
+
+<script>
+var home=document.getElementById('home'),pages=[].slice.call(document.querySelectorAll('.proj')),T0=document.title;
+function bars(p){[].forEach.call(p.querySelectorAll('.bars i'),function(i){i.style.width='0';setTimeout(function(){i.style.width=i.dataset.w+'%'},60)})}
+function route(){var h=decodeURIComponent(location.hash.slice(1)),p=h&&document.getElementById(h);
+if(p&&p.classList.contains('proj')){home.hidden=true;pages.forEach(function(x){x.hidden=x!==p});window.scrollTo(0,0);document.title=p.querySelector('h1').textContent+' – Reema Sherin';bars(p)}
+else{home.hidden=false;pages.forEach(function(x){x.hidden=true});document.title=T0;if(p)p.scrollIntoView()}}
+addEventListener('hashchange',route);route();
+document.querySelectorAll('.flt button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.flt button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var f=b.dataset.f;document.querySelectorAll('#grid>[data-t]').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.t.split(' ').indexOf(f)<0)});})});
+document.addEventListener('click',function(e){var i=e.target;if(i.tagName==='IMG'&&i.closest('.shot')){var l=document.createElement('div');l.className='lb';l.innerHTML='<img src="'+i.src+'" alt="">';l.onclick=function(){l.remove()};document.body.appendChild(l)}});
+addEventListener('keydown',function(e){var l=document.querySelector('.lb');if(e.key==='Escape'&&l)l.remove()});
+var tw=document.querySelector('.tw'),W=['AI','machine learning','full-stack development'];
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){tw.textContent='AI';document.querySelector('.cur').hidden=true}
+else{var wi=0,ci=0,del=false;(function tick(){var w=W[wi];ci+=del?-1:1;tw.textContent=w.slice(0,ci);var t=del?45:95;if(!del&&ci===w.length){del=true;t=1400}else if(del&&ci===0){del=false;wi=(wi+1)%W.length;t=350}setTimeout(tick,t)})()}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&matchMedia('(pointer:fine)').matches){var last=0,g=['✦','✿','♡','✧'];
+addEventListener('pointermove',function(e){var n=Date.now();if(n-last<60)return;last=n;var s=document.createElement('span');s.className='sp';s.textContent=g[Math.floor(Math.random()*g.length)];s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.appendChild(s);setTimeout(function(){s.remove()},900)})}
+</script>
+</body>
+</html>
